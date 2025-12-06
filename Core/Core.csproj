@@ -32,6 +32,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -41,10 +42,20 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Abstacts\Bases\BaseEntity.cs" />
+    <Compile Include="Abstracts\Bases\BaseEntity.cs" />
+    <Compile Include="Abstracts\IRepositories\ICategoryRepository.cs" />
+    <Compile Include="Abstracts\IRepositories\ITodoRepository.cs" />
+    <Compile Include="Abstracts\IServices\IUnitOfWork.cs" />
+    <Compile Include="Concretes\DTOs\TodoDTO.cs" />
     <Compile Include="Concretes\Entities\Category.cs" />
-    <Compile Include="Concretes\Entities\ToDo.cs" />
+    <Compile Include="Concretes\Entities\Todo.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utilities\Utilities.csproj">
+      <Project>{b9dcc631-18e1-4dc3-94cf-b1b931c59b9f}</Project>
+      <Name>Utilities</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
