@@ -45,6 +45,7 @@
     <Compile Include="Abstracts\Bases\BaseEntity.cs" />
     <Compile Include="Abstracts\IRepositories\ICategoryRepository.cs" />
     <Compile Include="Abstracts\IRepositories\ITodoRepository.cs" />
+    <Compile Include="Abstracts\IServices\ITodoService.cs" />
     <Compile Include="Abstracts\IServices\IUnitOfWork.cs" />
     <Compile Include="Concretes\DTOs\TodoDTO.cs" />
     <Compile Include="Concretes\Entities\Category.cs" />

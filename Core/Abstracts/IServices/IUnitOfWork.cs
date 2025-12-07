@@ -7,11 +7,10 @@ using System.Threading.Tasks;
 
 namespace Core.Abstracts.IServices
 {
-    public interface IUnitOfWork
+    public interface IUnitOfWork : IDisposable
     {
-        ITodoRepository ToDoRepository { get; }
+        ITodoRepository TodoRepository { get; }
         ICategoryRepository CategoryRepository { get; }
         void Commit();
-        void Dispose();
     }
 }

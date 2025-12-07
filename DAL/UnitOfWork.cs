@@ -19,7 +19,7 @@ namespace DAL
         }
 
         private ITodoRepository todoRepository;
-        public ITodoRepository ToDoRepository => todoRepository = todoRepository ?? new TodoRepository(context);
+        public ITodoRepository TodoRepository => todoRepository = todoRepository ?? new TodoRepository(context);
         private ICategoryRepository categoryRepository;
         public ICategoryRepository CategoryRepository => categoryRepository ?? new CategoryRepository(context);
 
@@ -39,15 +39,6 @@ namespace DAL
         public void Dispose()
         {
             context.Dispose();
-        }
-    }
-
-    public class UnitOfWorkFactory
-    {
-        public static IUnitOfWork Create()
-        {
-            var context = new TodoDb();
-            return new UnitOfWork(context);
         }
     }
 }
